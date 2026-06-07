@@ -1,0 +1,11 @@
+Model Information:
+* title:	Warhammer 40k | Single Generator
+* source:	https://sketchfab.com/3d-models/warhammer-40k-single-generator-ddc18d7cd3fe4c0aa9be85d3dd6d88cf
+* author:	armganes- (https://sketchfab.com/armganes-)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Warhammer 40k | Single Generator" (https://sketchfab.com/3d-models/warhammer-40k-single-generator-ddc18d7cd3fe4c0aa9be85d3dd6d88cf) by armganes- (https://sketchfab.com/armganes-) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

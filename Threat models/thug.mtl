@@ -1,0 +1,52 @@
+# Blender 5.1.2 MTL File: 'None'
+# www.blender.org
+
+newmtl Handle1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+newmtl Handle2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Handle2_diff.png
+map_d Handle2_diff.png
+
+newmtl Handle3Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Handle3_diff.png
+map_d Handle3_diff.png
+
+newmtl Handle4Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Sup34611_diff.png
+map_d Sup34611_diff.png
+
+newmtl Sup34611Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.025054 0.025054 0.025054
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Sup34611_diff.png
+map_d Sup34611_diff.png
